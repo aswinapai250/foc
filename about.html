@@ -2,55 +2,178 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>About | EliteShop Project</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | EliteShop</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
+
     <nav>
         <div class="logo">Elite<span>Shop</span></div>
         <ul class="nav-links">
             <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
             <li><a href="about.html" class="active">About</a></li>
-            <li><a href="cart.html">🛒 Cart (<span id="cart-count">0</span>)</a></li>
+            <li><a href="cart.html"><i class="fas fa-shopping-cart"></i> Cart <span class="cart-badge" id="cart-count">0</span></a></li>
         </ul>
     </nav>
 
-    <div class="about-hero">
-        <h1>Project Overview</h1>
-        <p>A Modern E-Commerce Solution built with Vanilla Web Technologies.</p>
+    <div class="page-banner">
+        <h1>About This Project</h1>
+        <p>Home / <span>About</span></p>
     </div>
 
     <div class="container">
+
+        <!-- INTRO -->
+        <div class="about-intro">
+            <div class="about-intro-text">
+                <h2>What is EliteShop?</h2>
+                <p>EliteShop is a fully functional e-commerce web application built as a college project using only <strong>HTML5, CSS3, and Vanilla JavaScript</strong> — no frameworks, no libraries for UI, just core web technologies.</p>
+                <p style="margin-top:0.8rem;">The goal was to demonstrate how a real shopping experience — with product listings, a working cart, filters, and persistent storage — can be built from scratch with a clean codebase.</p>
+            </div>
+            <div class="about-intro-img">
+                <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=500&q=80" alt="Coding"/>
+            </div>
+        </div>
+
+        <!-- FEATURES -->
+        <h2 class="section-title">Key Features</h2>
         <div class="about-grid">
             <div class="info-card">
                 <i class="fas fa-database"></i>
-                <h3>State Management</h3>
-                <p>Uses <strong>LocalStorage</strong> to persist cart data across page refreshes and navigation.</p>
+                <h3>LocalStorage Cart</h3>
+                <p>Cart data persists across page refreshes using the browser's <strong>localStorage</strong> API. Items remain even after closing the tab.</p>
+            </div>
+            <div class="info-card">
+                <i class="fas fa-search"></i>
+                <h3>Search & Filter</h3>
+                <p>Live product search and category filtering built purely with <strong>JavaScript array methods</strong> — no backend needed.</p>
             </div>
             <div class="info-card">
                 <i class="fas fa-mobile-alt"></i>
                 <h3>Responsive Design</h3>
-                <p>Built with <strong>CSS Grid & Flexbox</strong> to ensure the shop looks great on all devices.</p>
+                <p>Fully responsive layout using <strong>CSS Grid and Flexbox</strong>. Works smoothly on desktops, tablets, and mobile devices.</p>
             </div>
             <div class="info-card">
                 <i class="fas fa-code"></i>
-                <h3>Clean Code</h3>
-                <p>Modular JavaScript functions for a dry, maintainable, and scalable codebase.</p>
+                <h3>Modular JavaScript</h3>
+                <p>Shared <strong>script.js</strong> with reusable functions across all pages. DRY code principles applied throughout the project.</p>
+            </div>
+            <div class="info-card">
+                <i class="fas fa-palette"></i>
+                <h3>CSS Variables</h3>
+                <p>Uses <strong>CSS custom properties</strong> for consistent theming and easy color changes across the entire application.</p>
+            </div>
+            <div class="info-card">
+                <i class="fas fa-receipt"></i>
+                <h3>Order Summary</h3>
+                <p>Dynamic cart page with quantity controls, item removal, tax calculation, and a full order summary panel.</p>
             </div>
         </div>
 
+        <!-- TECH STACK -->
         <div class="tech-stack">
-            <h2>The Tech Stack</h2>
+            <h2>Tech Stack Used</h2>
             <div class="stack-icons">
-                <div class="stack-item"><i class="fab fa-html5"></i> <span>HTML5</span></div>
-                <div class="stack-item"><i class="fab fa-css3-alt"></i> <span>CSS3</span></div>
-                <div class="stack-item"><i class="fab fa-js"></i> <span>JavaScript</span></div>
+                <div class="stack-item">
+                    <i class="fab fa-html5" style="color:#e34f26;"></i>
+                    <span>HTML5</span>
+                    <small>Structure & Semantics</small>
+                </div>
+                <div class="stack-item">
+                    <i class="fab fa-css3-alt" style="color:#264de4;"></i>
+                    <span>CSS3</span>
+                    <small>Styling & Layout</small>
+                </div>
+                <div class="stack-item">
+                    <i class="fab fa-js" style="color:#f7df1e;"></i>
+                    <span>JavaScript</span>
+                    <small>Logic & Interactivity</small>
+                </div>
+                <div class="stack-item">
+                    <i class="fas fa-database" style="color:#3b82f6;"></i>
+                    <span>LocalStorage</span>
+                    <small>Data Persistence</small>
+                </div>
+                <div class="stack-item">
+                    <i class="fab fa-font-awesome" style="color:#528dd7;"></i>
+                    <span>Font Awesome</span>
+                    <small>Icons</small>
+                </div>
             </div>
         </div>
-        
-        
+
+        <!-- HOW IT WORKS -->
+        <h2 class="section-title">How It Works</h2>
+        <div class="steps-grid">
+            <div class="step-card">
+                <div class="step-num">1</div>
+                <h3>Browse Products</h3>
+                <p>Users can browse all products, search by name, filter by category, and sort by price on the Products page.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-num">2</div>
+                <h3>Add to Cart</h3>
+                <p>Clicking "Add to Cart" stores the product in localStorage. The cart counter in the nav updates instantly.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-num">3</div>
+                <h3>Review Cart</h3>
+                <p>On the Cart page, users can adjust quantities, remove items, and see a live order summary with tax and shipping.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-num">4</div>
+                <h3>Place Order</h3>
+                <p>Checkout clears the cart and shows a success confirmation — simulating the real order placement flow.</p>
+            </div>
+        </div>
+
+        <!-- PROJECT INFO -->
+        <div class="project-info-box">
+            <div>
+                <h4><i class="fas fa-graduation-cap"></i> Academic Details</h4>
+                <p>Subject: Web Technology</p>
+                <p>Course: B.Tech Computer Science</p>
+                <p>Submitted to: APJ Abdul Kalam Technological University</p>
+            </div>
+            <div>
+                <h4><i class="fas fa-folder-open"></i> Project Files</h4>
+                <p>📄 index.html — Home page</p>
+                <p>📄 products.html — Product listing</p>
+                <p>📄 cart.html — Shopping cart</p>
+                <p>📄 about.html — This page</p>
+                <p>🎨 style.css — All styles</p>
+                <p>⚙️ script.js — All logic</p>
+            </div>
+        </div>
+
     </div>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <div class="logo" style="margin-bottom:0.8rem;">Elite<span>Shop</span></div>
+                <p>Your one-stop destination for premium tech products.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="about.html">About</a>
+                <a href="cart.html">Cart</a>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <p><i class="fas fa-envelope"></i> support@eliteshop.com</p>
+                <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 EliteShop | College Project | Built with HTML, CSS & JavaScript</p>
+        </div>
+    </footer>
 
     <script src="script.js"></script>
 </body>

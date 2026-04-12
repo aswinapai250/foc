@@ -2,26 +2,141 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>EliteShop | Home</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
+
+    <!-- NAVBAR -->
     <nav>
         <div class="logo">Elite<span>Shop</span></div>
         <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="products.html">Products</a></li>
             <li><a href="about.html">About</a></li>
-            <li><a href="cart.html">🛒 Cart (<span id="cart-count">0</span>)</a></li>
+            <li><a href="cart.html"><i class="fas fa-shopping-cart"></i> Cart <span class="cart-badge" id="cart-count">0</span></a></li>
         </ul>
     </nav>
 
-    <header>
-        <h1>Premium Tech Store</h1>
+    <!-- HERO -->
+    <header class="hero">
+        <div class="hero-content">
+            <p class="hero-tag">New Arrivals 2025</p>
+            <h1>Next-Level Tech,<br>Delivered to You</h1>
+            <p>Premium gadgets and electronics at unbeatable prices. Free shipping on orders above ₹5000.</p>
+            <div class="hero-btns">
+                <a href="products.html" class="btn-primary">Shop Now <i class="fas fa-arrow-right"></i></a>
+                <a href="about.html" class="btn-outline">About the Project</a>
+            </div>
+        </div>
+        <div class="hero-img">
+            <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=600&q=80" alt="Tech Products"/>
+        </div>
     </header>
 
-    <main id="product-grid"></main>
-    <div id="toast" class="toast">Added to cart! 🛒</div>
+    <!-- STATS BAR -->
+    <div class="stats-bar">
+        <div class="stat"><i class="fas fa-truck"></i> Free Shipping over ₹5000</div>
+        <div class="stat"><i class="fas fa-undo"></i> Easy 30-Day Returns</div>
+        <div class="stat"><i class="fas fa-shield-alt"></i> 1-Year Warranty</div>
+        <div class="stat"><i class="fas fa-headset"></i> 24/7 Support</div>
+    </div>
+
+    <!-- CATEGORIES -->
+    <section class="section">
+        <h2 class="section-title">Shop by Category</h2>
+        <div class="cat-grid">
+            <a href="products.html?cat=laptop" class="cat-card">
+                <i class="fas fa-laptop"></i>
+                <span>Laptops</span>
+            </a>
+            <a href="products.html?cat=audio" class="cat-card">
+                <i class="fas fa-headphones"></i>
+                <span>Audio</span>
+            </a>
+            <a href="products.html?cat=peripherals" class="cat-card">
+                <i class="fas fa-keyboard"></i>
+                <span>Peripherals</span>
+            </a>
+            <a href="products.html?cat=mobile" class="cat-card">
+                <i class="fas fa-mobile-alt"></i>
+                <span>Mobile</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS -->
+    <section class="section">
+        <h2 class="section-title">Featured Products</h2>
+        <div id="product-grid"></div>
+        <div style="text-align:center; margin-top:2rem;">
+            <a href="products.html" class="btn-primary">View All Products <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- WHY US -->
+    <section class="why-section">
+        <h2 class="section-title" style="color:#fff;">Why Choose EliteShop?</h2>
+        <div class="why-grid">
+            <div class="why-card">
+                <i class="fas fa-star"></i>
+                <h3>Top Brands</h3>
+                <p>Only authentic, certified products from trusted global brands.</p>
+            </div>
+            <div class="why-card">
+                <i class="fas fa-lock"></i>
+                <h3>Secure Payments</h3>
+                <p>Your payment data is always encrypted and 100% safe with us.</p>
+            </div>
+            <div class="why-card">
+                <i class="fas fa-bolt"></i>
+                <h3>Fast Delivery</h3>
+                <p>Same-day dispatch for orders placed before 2 PM on working days.</p>
+            </div>
+        </div>
+    </section>
+
+    <div id="toast" class="toast"><i class="fas fa-check-circle"></i> Added to cart!</div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <div class="logo" style="margin-bottom:0.8rem;">Elite<span>Shop</span></div>
+                <p>Your one-stop destination for premium tech products.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="about.html">About</a>
+                <a href="cart.html">Cart</a>
+            </div>
+            <div>
+                <h4>Categories</h4>
+                <a href="products.html?cat=laptop">Laptops</a>
+                <a href="products.html?cat=audio">Audio</a>
+                <a href="products.html?cat=peripherals">Peripherals</a>
+                <a href="products.html?cat=mobile">Mobile</a>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <p><i class="fas fa-envelope"></i> support@eliteshop.com</p>
+                <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                <p><i class="fas fa-map-marker-alt"></i> Kochi, Kerala</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 EliteShop | College Project | Built with HTML, CSS & JavaScript</p>
+        </div>
+    </footer>
 
     <script src="script.js"></script>
+    <script>
+        // Show only 6 featured products on home page
+        renderProducts(products.slice(0, 6), 'product-grid');
+    </script>
 </body>
 </html>
